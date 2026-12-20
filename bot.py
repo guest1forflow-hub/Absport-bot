@@ -15,8 +15,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 # Models are tried in this order. If one stops working, change the names here
 # (see the model list at aistudio.google.com).
 GEMINI_MODELS = [
-    os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
-    "gemini-2.5-flash-lite",
+    os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"),
 ]
 
 # name -> RSS feed URL. Test each one in your browser; remove any that fail.
